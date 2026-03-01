@@ -1,0 +1,9 @@
+services:
+  autoscale:
+    image: g25ai1006/autoscale:0.4
+    container_name: autoscale
+    restart: always
+    ports:
+      - "80:5000"
+    environment:
+      SPRING_PROFILES_ACTIVE: dev
